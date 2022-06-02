@@ -1,6 +1,6 @@
 
 
-
+```c
 // read the two motor encoders and print the angles
 
 #include <Encoder.h> // https://www.pjrc.com/teensy/td_libs_Encoder.html
@@ -37,3 +37,4 @@ void loop() {
   Serial.println(rightAngle);
   delay(100);
 }
+```
