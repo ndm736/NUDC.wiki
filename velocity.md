@@ -99,3 +99,7 @@ void loop() {
   }
 }
 ```
+
+Here are the resulting velocities (red and green) in degrees per second, and the duty cycle (blue) from 0 to 255. Note the motors are a little different, probably friction, and they don't start rotating until at least a few percent duty.
+
+![](https://github.com/ndm736/NUDC/blob/main/img/dc2022_velocity_vs_pwm.png)
