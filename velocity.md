@@ -1,6 +1,6 @@
 
 
-
+```c
 // ramp up the motor speeds while printing the velocities
 #include <Encoder.h>
 
@@ -98,3 +98,4 @@ void loop() {
     }
   }
 }
+```
