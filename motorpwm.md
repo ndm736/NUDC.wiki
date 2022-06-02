@@ -1,6 +1,6 @@
 
 
-
+```c
 // Drive the two motors forwards and backwards at different speeds
 // motor driver - https://www.pololu.com/product/2960
 
@@ -80,5 +80,5 @@ void loop() {
   digitalWrite(rightDIR, LOW);
   Serial.println("BOTH OFF");
   delay(3000);
-
 }
+```
