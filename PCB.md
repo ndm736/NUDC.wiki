@@ -2,12 +2,12 @@ I have purchased a [Teensy 4.0](https://www.pjrc.com/store/teensy40.html) and [s
 
 Here is the full circuit diagram:
 
-![insert diagram](https://github.com/ndm736/NUDC/tree/main/img)
+![insert diagram](https://github.com/ndm736/NUDC/blob/main/img/circuit_diagram.png)
 
 
 which is a lot more useful than an image of the board:
 
-![insert image](https://github.com/ndm736/NUDC/tree/main/img)
+![see the sample board](https://github.com/ndm736/NUDC/tree/main/img)
 
 
 Here is the pinout of the Teensy 4.0:
@@ -22,5 +22,5 @@ Note that the Teensy gets power from the USB cable and the Vin pin, which can be
 
 It also helps to have a little breakout board for the motors to plug into:
 
-![insert image](https://github.com/ndm736/NUDC/tree/main/img)
+![see the sample robot](https://github.com/ndm736/NUDC/tree/main/img)
 
