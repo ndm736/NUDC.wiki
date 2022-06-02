@@ -125,3 +125,7 @@ void loop() {
   delay(1500);
 }
 ```
+
+Here are the reported velocities (red and blue) in degree per second. Play with KP to get a faster response (with more oscillations) or slower response (with more steady state error):
+
+![](https://github.com/ndm736/NUDC/blob/main/img/dc2022_velocity_control.png)
