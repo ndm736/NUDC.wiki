@@ -4,3 +4,6 @@
 [Test Display](https://github.com/ndm736/NUDC/wiki/TestDisplay)
 
 [Test Color Sensor](https://github.com/ndm736/NUDC/wiki/TestColor)
+
+[Test Range Finder](https://github.com/ndm736/NUDC/wiki/Test-Range-Finder)
+
