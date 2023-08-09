@@ -6,8 +6,8 @@
 
 #include "pio_encoder.h"
 
-PioEncoder encA(2);
-PioEncoder encB(6);
+PioEncoder encA(12); // motor encoder wires, blue and green, must be sequential
+PioEncoder encB(14);
 float prevAangle = 0;  // previous angles to use in velocity calc
 float prevBangle = 0;
 int delayTime = 10;  // 10mS = 100 Hz
@@ -37,7 +37,7 @@ void loop() {
   // print the velocities
   Serial.print("A vel = ");
   Serial.print(motorAvel);
-  Serial.print(" B vrl = ");
+  Serial.print(" B vel = ");
   Serial.println(motorBvel);
 
   delay(delayTime);
