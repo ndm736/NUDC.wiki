@@ -9,3 +9,5 @@
 
 [Test read encoders](https://github.com/ndm736/NUDC/wiki/Test-Read-Encoders)
 
+[Motor Velocity Control](https://github.com/ndm736/NUDC/wiki/Motor-Velocity-Control)
+
