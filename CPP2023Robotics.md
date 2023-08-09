@@ -7,3 +7,5 @@
 
 [Test Range Finder](https://github.com/ndm736/NUDC/wiki/Test-Range-Finder)
 
+[Test read encoders](https://github.com/ndm736/NUDC/wiki/Test-Read-Encoders)
+
