@@ -1,5 +1,5 @@
 
-[Test Motors](https://github.com/ndm736/NUDC/wiki/CPP2023Robotics/testMotors)
+[Test Motors](https://github.com/ndm736/NUDC/wiki/CPP2023Robotics/testMotor)
 
 [Test Display](https://github.com/ndm736/NUDC/wiki/CPP2023Robotics/testDisplay)
 
